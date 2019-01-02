@@ -7,7 +7,9 @@
 Ps: Google官方实现文档 https://github.com/flutter/flutter/wiki/Add-Flutter-to-existing-apps
 
     ## Android
-
+    * 任意文件路径下 
+      $ cd some/path/
+      $ flutter create -t module my_flutter
 
 
 # Part 2: 以第三方Library的形式加入现有的工程（ android : aar / iOS: .a ）
