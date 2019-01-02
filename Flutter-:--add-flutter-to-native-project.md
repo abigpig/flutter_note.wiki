@@ -14,12 +14,12 @@ Ps: Google官方实现文档 https://github.com/flutter/flutter/wiki/Add-Flutter
 
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG600.png)
     2.原生工程目录下settings.gradle:
-   // MyApp/settings.gradle
-      include ':app'                                     // assumed existing content
-      setBinding(new Binding([gradle: this]))            // new
-      evaluate(new File(                                 // new
-      settingsDir.parentFile,                            // new
-      'my_flutter/.android/include_flutter.groovy')      // new      
+      // MyApp/settings.gradle
+         include ':app'                                     // assumed existing content
+         setBinding(new Binding([gradle: this]))            // new
+         evaluate(new File(                                 // new
+         settingsDir.parentFile,                            // new
+         'my_flutter/.android/include_flutter.groovy')      // new      
 
 
     3.原生工程目录下build.gradle:  
