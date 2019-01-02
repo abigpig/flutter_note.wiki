@@ -39,9 +39,9 @@ Ps: Google官方实现文档 https://github.com/flutter/flutter/wiki/Add-Flutter
 
 ## Android 
  
-    1. 按以下方式生成，即可以 以modul形式debug/hot reload代码，又可以生成aar提供给他人的flutter项目工程。
-       * $flutter create --template=module libratone_flutter_plugin
-       * 注释掉 /Users/eminem/Desktop/libratone_flutter_plugin/.android/app/build.gradle 文件中
+     ### 按以下方式生成，即可以 以modul形式debug/hot reload代码，又可以生成aar提供给他人的flutter项目工程。
+       1.$flutter create --template=module libratone_flutter_plugin
+       2.注释掉 /Users/eminem/Desktop/libratone_flutter_plugin/.android/app/build.gradle 文件中
          //applicationId "com.example.libratoneflutterplugin.host"
 
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG605.png)
