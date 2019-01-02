@@ -6,7 +6,7 @@
 
 Ps: Google官方实现文档 https://github.com/flutter/flutter/wiki/Add-Flutter-to-existing-apps
 
-    # Android
+## Android
 
     1. 任意文件路径下 
       $ cd some/path/
