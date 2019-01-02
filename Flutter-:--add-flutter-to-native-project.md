@@ -44,6 +44,8 @@ Ps: Google官方实现文档 https://github.com/flutter/flutter/wiki/Add-Flutter
 
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG619.png)
 
+     缺少.so文件
+
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG2.png)
 
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG3.png)
