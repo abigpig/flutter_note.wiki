@@ -6,7 +6,8 @@
 
 
 
-## Part 2: 以第三方Library的形式加入现有的工程（ android : aar / iOS: .a ）
+# Part 2: 以第三方Library的形式加入现有的工程（ android : aar / iOS: .a ）
 
-**优点**：
+**优点**：团队 人员工作解耦 开发flutter的 开发原生android  开发原生 iOS的 ，各司其职。
 
+**缺点**：团队中无flutter开发环境的，无法调试。
