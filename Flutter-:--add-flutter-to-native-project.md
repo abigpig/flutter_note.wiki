@@ -4,7 +4,7 @@
 
 **缺点**：团队所有成员均要安装flutter 及其附属工具 编译环境，并简单掌握flutter相关知识
 
-Ps: https://github.com/flutter/flutter/wiki/Add-Flutter-to-existing-apps
+Ps: Google官方实现文档 https://github.com/flutter/flutter/wiki/Add-Flutter-to-existing-apps
 
     ## Android
 
