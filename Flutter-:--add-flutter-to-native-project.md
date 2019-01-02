@@ -23,10 +23,10 @@ Ps: Google官方实现文档 https://github.com/flutter/flutter/wiki/Add-Flutter
 
 
     3.原生工程目录下build.gradle:  
-   // MyApp/app/build.gradle
-      dependencies {
-      implementation project(':flutter'):
-      }
+      // MyApp/app/build.gradle
+         dependencies {
+           implementation project(':flutter'):
+         }
 
                                                        
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG602.png)
