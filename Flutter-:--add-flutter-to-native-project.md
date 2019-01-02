@@ -13,6 +13,7 @@ Ps: Google官方实现文档 https://github.com/flutter/flutter/wiki/Add-Flutter
       $ flutter create -t module my_flutter (或者 flutter create --template=module my_flutter)
 
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG600.png)
+   
     2.原生工程目录下settings.gradle:
       // MyApp/settings.gradle
          include ':app'                                     // assumed existing content
