@@ -57,5 +57,10 @@ Ps: Google官方实现文档 https://github.com/flutter/flutter/wiki/Add-Flutter
 
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG606.png)
 
+    4. 若想单独运行flutter，会遇到如下问题。附带解决方案
+
+![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG608.png)
+![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG609.png)
+![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG610.png)
 
 ### 1.生成AAR文件
