@@ -14,7 +14,6 @@ Ps: Google官方实现文档 https://github.com/flutter/flutter/wiki/Add-Flutter
 
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG600.png)
     2.原生工程目录下settings.gradle:
-
    // MyApp/settings.gradle
       include ':app'                                     // assumed existing content
       setBinding(new Binding([gradle: this]))            // new
@@ -24,7 +23,6 @@ Ps: Google官方实现文档 https://github.com/flutter/flutter/wiki/Add-Flutter
 
 
     3.原生工程目录下build.gradle:  
-
    // MyApp/app/build.gradle
       dependencies {
       implementation project(':flutter'):
