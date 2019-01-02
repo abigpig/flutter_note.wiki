@@ -11,10 +11,18 @@ Ps: Google官方实现文档 https://github.com/flutter/flutter/wiki/Add-Flutter
     1. 任意文件路径下 
       $ cd some/path/
       $ flutter create -t module my_flutter (或者 flutter create --template=module my_flutter)
-      ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG600.png)
-
 
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG600.png)
+    2.原生工程目录下
+      settings.gradle:
+
+      // MyApp/settings.gradle
+      include ':app'                                     // assumed existing content
+      setBinding(new Binding([gradle: this]))            // new
+      evaluate(new File(                                 // new
+      settingsDir.parentFile,                            // new
+      'my_flutter/.android/include_flutter.groovy')      // new                                                               
+
 # Part 2: 以第三方Library的形式加入现有的工程（ android : aar / iOS: .a ）
 
 **优点**：团队 人员工作解耦 开发flutter的 开发原生android  开发原生 iOS的 ，各司其职。
