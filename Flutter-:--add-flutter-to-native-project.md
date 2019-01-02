@@ -47,10 +47,13 @@ Ps: Google官方实现文档 https://github.com/flutter/flutter/wiki/Add-Flutter
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG605.png)
 
     3.$ flutter create --template=app libratone_flutter_plugin
-      flutter项目结构变化如下（android/iOS 2个文件目录用于flutter以application mode运行，.android/.iOS 2个文件目录用户 
-      flutter以module mode运行）
+      flutter项目结构变化如下
+     （android/iOS 2个文件目录用于flutter以application mode运行，
+      .android/.iOS 2个文件目录用户flutter以module mode运行）
 
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG607.png)
 
      以我认知flutter允许多种模式文件结构并存，如下图说明：
+
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG606.png)
+
