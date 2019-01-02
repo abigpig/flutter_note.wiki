@@ -55,7 +55,7 @@ Ps: Google官方实现文档 https://github.com/flutter/flutter/wiki/Add-Flutter
 
      以我认知flutter允许多种模式文件结构并存，如下图说明：
 
-![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG607.png)
+![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG606.png)
 
 
 ### 1.生成AAR文件
