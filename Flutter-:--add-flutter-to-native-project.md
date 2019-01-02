@@ -18,9 +18,7 @@ Ps: Google官方实现文档 https://github.com/flutter/flutter/wiki/Add-Flutter
       // MyApp/settings.gradle
          include ':app'                                     // assumed existing content
          setBinding(new Binding([gradle: this]))            // new
-         evaluate(new File(                                 // new
-         settingsDir.parentFile,                            // new
-         'my_flutter/.android/include_flutter.groovy')      // new      
+         evaluate(new File('/Users/eminem/Desktop/my_flutter/.android/include_flutter.groovy')      // new      
 
 
     3.原生工程目录下build.gradle:  
@@ -38,3 +36,8 @@ Ps: Google官方实现文档 https://github.com/flutter/flutter/wiki/Add-Flutter
 **优点**：团队 人员工作解耦 开发flutter的 开发原生android  开发原生 iOS的 ，各司其职。
 
 **缺点**：团队中无flutter开发环境的，无法调试。
+
+## Android 
+ 
+    1. 按以下方式生成，即可以 以modul形式debug/hot reload代码，又可以生成aar提供给他人的flutter项目工程。
+       * $flutter create --template=module libratone_flutter_plugin
