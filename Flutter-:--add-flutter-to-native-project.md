@@ -29,13 +29,25 @@ Ps: Google官方实现文档 https://github.com/flutter/flutter/wiki/Add-Flutter
 
                                                        
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG602.png)
+
     4.原生代码启动flutter界面 如下：
+
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG603.png)
+
     5.可能会碰到如下错误：
+
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG613.png)
+
       缺少dart编译解释器，解压flutter运行出来的apk文件里面有，copy到原生文件相应目录即可：
+
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG614.png)
+
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG619.png)
+
+![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG2.png)
+
+![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG3.png)
+
 # Part 2: 以第三方Library的形式加入现有的工程（ android : aar / iOS: .a ）
 
 **优点**：团队 人员工作解耦 开发flutter的 开发原生android  开发原生 iOS的 ，各司其职。
