@@ -13,6 +13,8 @@ Ps: Google官方实现文档 https://github.com/flutter/flutter/wiki/Add-Flutter
       $ flutter create -t module my_flutter (或者 flutter create --template=module my_flutter)
       ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG600.png)
 
+
+![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG600.png)
 # Part 2: 以第三方Library的形式加入现有的工程（ android : aar / iOS: .a ）
 
 **优点**：团队 人员工作解耦 开发flutter的 开发原生android  开发原生 iOS的 ，各司其职。
