@@ -69,6 +69,12 @@ Ps: Google官方实现文档 https://github.com/flutter/flutter/wiki/Add-Flutter
 
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG26.png)
 
+    3.添加Dart code 的 build phase 
+     "$FLUTTER_ROOT/packages/flutter_tools/bin/xcode_backend.sh" build
+     "$FLUTTER_ROOT/packages/flutter_tools/bin/xcode_backend.sh" embed
+
+![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG27.png)
+
 
 # Part 2: 以第三方Library的形式加入现有的工程（ android : aar / iOS: .a ）
 
