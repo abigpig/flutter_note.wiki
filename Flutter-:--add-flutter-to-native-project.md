@@ -36,12 +36,21 @@ Ps: Google官方实现文档 https://github.com/flutter/flutter/wiki/Add-Flutter
 
     5.可能会碰到如下错误：
 
-     缺少.so文件 (
-     flutter项目根目录下执行，flutter build apk --release --target-platform android-arm,得到apk)
+     缺少.so文件 
+     (flutter项目根目录下执行，flutter build apk --release --target-platform android-arm,得到apk)
 
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG2.png)
 
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG3.png)
+
+![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG613.png)
+
+      缺少dart编译解释器，解压flutter运行出来的apk文件里面有，copy到原生文件相应目录即可：
+
+![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG614.png)
+
+![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG619.png)
+
 
 # Part 2: 以第三方Library的形式加入现有的工程（ android : aar / iOS: .a ）
 
