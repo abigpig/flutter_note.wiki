@@ -123,5 +123,11 @@ Ps: 闲鱼团队技术分享文档 https://zhuanlan.zhihu.com/p/40528502 ，思�
 
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG18.png)
 
+     会遇到下面这个问题和解决方案
+
+![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG644.png)
+
+![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG651.png)
+
 
 ## iOS
