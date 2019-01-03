@@ -43,9 +43,10 @@ Ps: Google官方实现文档 https://github.com/flutter/flutter/wiki/Add-Flutter
 
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG3.png)
 
-![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG613.png)
 
       缺少dart编译解释器，解压flutter运行出来的apk文件里面有，copy到原生文件相应目录即可：
+
+![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG613.png)
 
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG614.png)
 
