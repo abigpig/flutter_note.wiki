@@ -92,3 +92,7 @@ Ps: Google官方实现文档 https://github.com/flutter/flutter/wiki/Add-Flutter
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG610.png)
 
 ### 1.生成AAR文件
+
+Ps: 闲鱼团队技术分享文档 https://zhuanlan.zhihu.com/p/40528502 ，思路来自闲鱼，实现其来和他们的不同
+
+
