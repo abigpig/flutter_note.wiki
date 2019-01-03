@@ -44,13 +44,21 @@ Ps: Google官方实现文档 https://github.com/flutter/flutter/wiki/Add-Flutter
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG3.png)
 
 
-      缺少dart编译解释器，解压flutter运行出来的apk文件里面有，copy到原生文件相应目录即可：
+      缺少dart编译解释器
+     (flutter项目根目录下执行，flutter build bundle)
 
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG613.png)
 
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG614.png)
 
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG619.png)
+
+      缺少flutter assete
+      (flutter项目根目录下执行，flutter build bundle)
+
+![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG613.png)
+
+![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG614.png)
 
 
 # Part 2: 以第三方Library的形式加入现有的工程（ android : aar / iOS: .a ）
