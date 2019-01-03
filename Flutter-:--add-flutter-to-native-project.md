@@ -59,6 +59,11 @@ Ps: Google官方实现文档 https://github.com/flutter/flutter/wiki/Add-Flutter
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG6.png)
 
 
+## iOS
+
+
+
+
 # Part 2: 以第三方Library的形式加入现有的工程（ android : aar / iOS: .a ）
 
 **优点**：团队 人员工作解耦 开发flutter的 开发原生android  开发原生 iOS的 ，各司其职。
@@ -117,3 +122,6 @@ Ps: 闲鱼团队技术分享文档 https://zhuanlan.zhihu.com/p/40528502 ，思�
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG17.png)
 
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG18.png)
+
+
+## iOS
