@@ -85,6 +85,9 @@ Ps: Google官方实现文档 https://github.com/flutter/flutter/wiki/Add-Flutter
 
 ![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG27.png)
 
+    4.原生调用flutter界面
+
+![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG28.png)
 
 
 
