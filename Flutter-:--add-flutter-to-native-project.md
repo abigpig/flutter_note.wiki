@@ -95,4 +95,19 @@ Ps: Google官方实现文档 https://github.com/flutter/flutter/wiki/Add-Flutter
 
 Ps: 闲鱼团队技术分享文档 https://zhuanlan.zhihu.com/p/40528502 ，思路来自闲鱼，实现其来和他们的不同
 
+    1. android目录 以library形式
+
+![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG8.png)
+
+    2. android目录 manifest 去掉 application 标签的属性
+
+![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG9.png)
+
+    3. flutter项目根目录执行 flutter build apk --release --target-platform android-arm
+       得到release aar  ,去掉--release 可得到 debug版本。  android-arm 为V7的包 ，android-arm64 v8的包
+
+![](https://github.com/abigpig/Objective-C/blob/master/imges/WechatIMG10.png)
+
+
+
 
